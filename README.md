@@ -1,7 +1,6 @@
 # Nikita Korolev
 
-**Full-stack TypeScript developer · React, Next.js & NestJS**  
-[Portfolio](https://enkeym-site.vercel.app) · [Agent Harness](https://github.com/enkeym/harness) · [TunnelVPN](https://github.com/enkeym/tunnel-vpn)
+**Full-stack TypeScript developer · React, Next.js & NestJS**
 
 I build and maintain web applications in TypeScript. My experience on a long-running production project spans React interfaces, NestJS APIs, real-time updates with Socket.IO, and relational databases.
 
