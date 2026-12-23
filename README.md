@@ -1,34 +1,17 @@
 # Nikita Korolev
 
-**Full-stack TypeScript developer · React, Next.js & NestJS**
+I like making my own tools. Most of what I share here started with something I wanted to use myself.
 
-I build and maintain web applications in TypeScript. My experience on a long-running production project spans React interfaces, NestJS APIs, real-time updates with Socket.IO, and relational databases.
+## [Agent Harness](https://github.com/enkeym/harness)
 
-## Agent Harness: from task to merge request
+I’m working on a way to hand a coding agent a task from my board and come back to a change I can review. The part I’m most interested in is what happens after the agent says “done.” I want to see what it checked, what it missed and where I still need to make a call.
 
-Outside work, I’m building [Agent Harness](https://github.com/enkeym/harness), an autopilot for software development. My goal is for an AI coding agent to pick up a task, implement the change, and open a merge request that shows reviewers how it verified each requirement.
+## [TunnelVPN](https://github.com/enkeym/tunnel-vpn)
 
-- **Code search:** TokenSave traces function calls and dependencies. RAGSave finds relevant code and documentation even when the task uses different terminology.
-- **Automation:** [Tasker](https://github.com/enkeym/harness/tree/main/tasker) connects task boards to merge requests and runs coding agents in Docker containers.
-- **Verification:** Reviewers can see which tests cover each acceptance criterion and what still needs a manual check.
+I built TunnelVPN so I could use several VPNs on Windows without constantly switching between them. I choose which sites go through each one and leave everything else on my usual connection. [Download TunnelVPN](https://github.com/enkeym/tunnel-vpn/releases)
 
-## Selected projects
+## A few other projects
 
-| Project | Engineering focus |
-| :--- | :--- |
-| [Agent Harness](https://github.com/enkeym/harness) | Developer tools for AI coding agents built around OpenCode, MCP and Docker. |
-| [TunnelVPN](https://github.com/enkeym/tunnel-vpn) | A Windows service manages multiple tunnels and split routing for a desktop UI, tray and CLI. Python, Rust and WebView2. [Releases](https://github.com/enkeym/tunnel-vpn/releases) |
-| [VPN Management Platform](https://github.com/enkeym/vpn-management) | A NestJS backend for Telegram-based VPN subscriptions, payment processing, family accounts and device limits. Architecture overview. |
-| [Trader](https://github.com/enkeym/trader-case-study) | A NestJS and PostgreSQL trading service. [Parity tests](https://github.com/enkeym/trader-case-study/blob/main/src/strategy/momentum-parity-real.spec.ts) compare portfolio decisions with a reference calculation on historical data. |
-| [3D Portfolio](https://github.com/enkeym/enkeym.site) | Interactive scenes built with Next.js, Three.js and React Three Fiber. [Live site](https://enkeym-site.vercel.app) |
-| [E-commerce](https://github.com/enkeym/E-commerce) | A full-stack learning project covering authentication, product search, cart and checkout with React, Express and Prisma. |
-| [Tekctura](https://github.com/enkeym/tekctura) | A responsive studio portfolio with custom gallery navigation, video playback and a server-side contact form. |
+I also built a [Telegram bot](https://github.com/enkeym/vpn-management) for people to manage their VPN subscriptions and share access with family. In [Trader](https://github.com/enkeym/trader-case-study), I explore how a trading strategy would have played out by replaying historical prices one day at a time.
 
-## Technologies I work with
-
-| Area | Tools |
-| :--- | :--- |
-| Frontend | TypeScript, React, Next.js, Vite, Zustand, Redux Toolkit, TanStack Query, SCSS |
-| Backend | Node.js, NestJS, Express, REST, OpenAPI, Socket.IO |
-| Data | PostgreSQL, MariaDB, Redis, Prisma, Drizzle ORM |
-| Testing & delivery | Vitest, Jest, Playwright, Docker, GitHub Actions, GitLab CI/CD |
+I use [my personal site](https://enkeym-site.vercel.app) to play with 3D in the browser. Feel free to spin the models or [take a look at the code](https://github.com/enkeym/enkeym.site).
