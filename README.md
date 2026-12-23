@@ -1,17 +1,13 @@
 # Nikita Korolev
 
-I like making my own tools. Most of what I share here started with something I wanted to use myself.
+**[Agent Harness](https://github.com/enkeym/harness)** — Tools for AI coding agents to pick up tasks, write code, run checks and open merge requests.
 
-## [Agent Harness](https://github.com/enkeym/harness)
+**[TunnelVPN](https://github.com/enkeym/tunnel-vpn)** — A Windows VPN client with simultaneous tunnels and per-site routing.
 
-I’m working on a way to hand a coding agent a task from my board and come back to a change I can review. The part I’m most interested in is what happens after the agent says “done.” I want to see what it checked, what it missed and where I still need to make a call.
+**[VPN Management](https://github.com/enkeym/vpn-management)** — A VPN service delivered through a Telegram bot, from payment to setup and renewal.
 
-## [TunnelVPN](https://github.com/enkeym/tunnel-vpn)
+**[Trader](https://github.com/enkeym/trader-case-study)** — An automated trading bot that buys and sells assets based on price momentum.
 
-I built TunnelVPN so I could use several VPNs on Windows without constantly switching between them. I choose which sites go through each one and leave everything else on my usual connection. [Download TunnelVPN](https://github.com/enkeym/tunnel-vpn/releases)
+**[enkeym.site](https://github.com/enkeym/enkeym.site)** — An early draft of my personal portfolio with interactive 3D scenes. [Preview](https://enkeym-site.vercel.app)
 
-## A few other projects
-
-I also built a [Telegram bot](https://github.com/enkeym/vpn-management) for people to manage their VPN subscriptions and share access with family. In [Trader](https://github.com/enkeym/trader-case-study), I explore how a trading strategy would have played out by replaying historical prices one day at a time.
-
-I use [my personal site](https://enkeym-site.vercel.app) to play with 3D in the browser. Feel free to spin the models or [take a look at the code](https://github.com/enkeym/enkeym.site).
+**[E-commerce](https://github.com/enkeym/E-commerce)** — An online store with product search, a shopping cart, checkout and order history.
