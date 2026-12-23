@@ -3,17 +3,15 @@
 **Full-stack TypeScript developer · React, Next.js & NestJS**  
 [Portfolio](https://enkeym-site.vercel.app) · [Agent Harness](https://github.com/enkeym/harness) · [TunnelVPN](https://github.com/enkeym/tunnel-vpn)
 
-I work across the TypeScript stack, from React interfaces and client-side state to NestJS APIs, real-time communication and relational databases. My professional experience includes long-term work on a production web application.
+I build and maintain web applications in TypeScript. My experience on a long-running production project spans React interfaces, NestJS APIs, real-time updates with Socket.IO, and relational databases.
 
-## Building an autopilot for software development
+## Agent Harness: from task to merge request
 
-My main side project is [Agent Harness](https://github.com/enkeym/harness). I’m working toward a fully automated workflow that takes a task from a board to a tested change ready for human review.
+Outside work, I’m building [Agent Harness](https://github.com/enkeym/harness), an autopilot for software development. My goal is for an AI coding agent to pick up a task, implement the change, and open a merge request that shows reviewers how it verified each requirement.
 
-The engineering question I keep coming back to is **how can an agent show that it solved the right problem?** I build tools that help it find relevant code, track acceptance criteria and connect each claim to a check.
-
-- **Code search:** TokenSave follows symbols and their callers. RAGSave finds related code and documentation by meaning.
-- **Automation:** [Tasker](https://github.com/enkeym/harness/tree/main/tasker) runs agent workflows in Docker and connects task boards with merge requests.
-- **Verification:** Reusable review workflows and regression tests help catch changes outside the intended scope.
+- **Code search:** TokenSave traces function calls and dependencies. RAGSave finds relevant code and documentation even when the task uses different terminology.
+- **Automation:** [Tasker](https://github.com/enkeym/harness/tree/main/tasker) connects task boards to merge requests and runs coding agents in Docker containers.
+- **Verification:** Reviewers can see which tests cover each acceptance criterion and what still needs a manual check.
 
 ## Selected projects
 
