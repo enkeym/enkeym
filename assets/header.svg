@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title">
-  <title id="title">Nikita Korolev · enkeym</title>
+  <title id="title">enkeym · Full-stack Developer</title>
   <style>
     .sky { fill: #09121f }
     .name { fill: #f0f6ff }
@@ -110,8 +110,8 @@
     </g>
     <g class="handle">
       <path d="M47 76 58 56h6L53 76zm11 0 11-20h6L64 76z"/>
-      <text x="85" y="73" font-family="monospace" font-size="21" letter-spacing="1.5">enkeym</text>
+      <text x="85" y="73" font-family="monospace" font-size="21" letter-spacing="1.5">Full-stack Developer</text>
     </g>
-    <text class="name" x="44" y="146" font-family="Arial, Liberation Sans, sans-serif" font-size="56" font-weight="700" letter-spacing="-2">Nikita Korolev</text>
+    <text class="name" x="44" y="146" font-family="Arial, Liberation Sans, sans-serif" font-size="56" font-weight="700" letter-spacing="-2">enkeym</text>
   </g>
 </svg>
