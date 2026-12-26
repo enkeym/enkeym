@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
+  <style>
+    @keyframes scan { to { transform: translateY(14px) } }
+    @media (prefers-reduced-motion: no-preference) {
+      line { animation: scan 2.8s ease-in-out infinite alternate }
+    }
+  </style>
+  <rect width="44" height="44" rx="11" fill="#102c37"/>
+  <path d="M15 10h14q3 0 3 3v18q0 3-3 3H15q-3 0-3-3V13q0-3 3-3Zm2 7h10m-10 5h10m-10 5h6" stroke="#7ebcff" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <line x1="8" y1="15" x2="36" y2="15" stroke="#68e3da" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

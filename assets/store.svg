@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
+  <style>
+    @keyframes swing { from { transform: rotate(-6deg) } to { transform: rotate(6deg) } }
+    @media (prefers-reduced-motion: no-preference) {
+      g { transform-origin: 22px 11px; animation: swing 2.4s ease-in-out infinite alternate }
+    }
+  </style>
   <rect width="44" height="44" rx="11" fill="#36261e"/>
   <g stroke="#ffba85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M13 16h18l1.5 17h-21Z"/>

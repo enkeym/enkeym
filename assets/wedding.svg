@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
+  <style>
+    @keyframes heartbeat { 12%, 32% { transform: scale(1.1) } 22%, 44% { transform: scale(1) } }
+    @media (prefers-reduced-motion: no-preference) {
+      path { transform-origin: 22px 22px; animation: heartbeat 3.6s ease-in-out infinite }
+    }
+  </style>
+  <rect width="44" height="44" rx="11" fill="#3c2036"/>
+  <path d="M22 33C18 29 10 24 10 17a6.7 6.7 0 0 1 12-4 6.7 6.7 0 0 1 12 4c0 7-8 12-12 16Z" fill="#66324e" stroke="#ffa8ce" stroke-width="2" stroke-linejoin="round"/>
+</svg>

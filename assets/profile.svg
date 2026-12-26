@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
+  <style>
+    @keyframes drift { to { transform: translateY(-4px) } }
+    @media (prefers-reduced-motion: no-preference) {
+      path { animation: drift 3s ease-in-out infinite alternate }
+      path:nth-of-type(2) { animation-delay: -1s }
+      path:last-child { animation-delay: -2s }
+    }
+  </style>
+  <rect width="44" height="44" rx="11" fill="#09121f"/>
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M8 19q7-9 14-2t14-2" stroke="#6be4df"/>
+    <path d="M8 25q7-9 14-2t14-2" stroke="#7ebcff"/>
+    <path d="M8 31q7-9 14-2t14-2" stroke="#9a80ff"/>
+  </g>
+</svg>

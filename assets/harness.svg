@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
+  <style>
+    @keyframes sparkle { 50% { transform: scale(.65) rotate(45deg); opacity: .6 } }
+    @media (prefers-reduced-motion: no-preference) {
+      path:last-child { transform-origin: 28px 17px; animation: sparkle 4s ease-in-out infinite }
+    }
+  </style>
   <rect width="44" height="44" rx="11" fill="#102c37"/>
   <g fill="none" stroke="#68e3da" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="m11 16 6 6-6 6m10 0h10"/>
