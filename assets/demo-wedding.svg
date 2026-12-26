@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <style>
+    @keyframes reveal { to { transform: translateY(-12px) } }
+    @media (prefers-reduced-motion: no-preference) {
+      #letter { animation: reveal 3.8s ease-in-out infinite alternate }
+    }
+  </style>
+  <defs>
+    <radialGradient id="sky" cy=".38" r=".7">
+      <stop stop-color="#76385b"/><stop offset="1" stop-color="#27152c"/>
+    </radialGradient>
+    <linearGradient id="paper" x2="1" y2=".6">
+      <stop stop-color="#ffb5ce"/><stop offset="1" stop-color="#bb629b"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="318" height="178" rx="19" fill="url(#sky)" stroke="#703859"/>
+  <g stroke="#edb2c2" stroke-width="1.6" fill="none">
+    <path d="M125 115Q70 98 62 54m39 49Q71 94 61 98m22-12Q73 67 83 52m112 63q55-17 63-61m-39 49q30-9 40-5m-22-12q10-19 0-34"/>
+    <path fill="#d689ae" d="M66 70Q48 62 53 45q16 8 13 25Zm15 3q-9-17 8-29 6 16-8 29ZM77 98Q63 86 48 99q13 8 29-1Zm177-28q18-8 13-25-16 8-13 25Zm-15 3q9-17-8-29-6 16 8 29Zm4 25q14-12 29 1-13 8-29-1Z"/>
+  </g>
+  <path d="m104 58 56-39 56 39v58H104Z" fill="#9a4976" stroke="#ffc2d2" stroke-width="2"/>
+  <g id="letter">
+    <rect x="116" y="37" width="88" height="72" rx="5" fill="#ffefdf"/>
+    <path d="M160 75C125 53 151 42 160 54c9-12 35-1 0 21Z" fill="#d45280"/>
+  </g>
+  <path d="m104 58 56 35 56-35v58H104Zm0 58 46-29m20 0 46 29" fill="url(#paper)" stroke="#ffced5" stroke-width="2" stroke-linejoin="round"/>
+  <text x="20" y="158" fill="#fff1f4" font-family="Arial,sans-serif" font-size="26" font-weight="700">Wedding</text>
+  <path d="M279 158l18-18m-15 0h15v15" stroke="#ffafcb" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

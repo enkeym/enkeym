@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <style>
+    @keyframes spread { to { transform: translateX(10px) } }
+    @media (prefers-reduced-motion: no-preference) {
+      #left { animation: spread 3.4s ease-in-out infinite alternate }
+      #right { animation: spread 3.4s ease-in-out infinite alternate-reverse }
+    }
+  </style>
+  <defs>
+    <radialGradient id="sky" cy=".38" r=".7">
+      <stop stop-color="#135378"/><stop offset="1" stop-color="#091a31"/>
+    </radialGradient>
+    <linearGradient id="screen" x2=".8" y2="1">
+      <stop stop-color="#59fff0"/><stop offset=".6" stop-color="#208dec"/><stop offset="1" stop-color="#223e95"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="318" height="178" rx="19" fill="url(#sky)" stroke="#235678"/>
+  <g id="left">
+    <g transform="rotate(-12 96 74)">
+      <rect x="45" y="39" width="103" height="73" rx="8" fill="#113564" stroke="#6cafff" stroke-width="2"/>
+      <path d="m48 101 29-34 15 16 24-29 28 40v10H49Z" fill="#3472ca"/>
+      <circle cx="69" cy="56" r="7" fill="#79dfff"/>
+    </g>
+  </g>
+  <g id="right">
+    <g transform="rotate(12 216 74)">
+      <rect x="165" y="39" width="103" height="73" rx="8" fill="#113564" stroke="#6cafff" stroke-width="2"/>
+      <path d="M210 78q10-38 25-6t32-9m-57 28q10-38 25-6t32-9m-57 28q10-38 25-6t32-9" fill="none" stroke="#49cddd" stroke-width="3"/>
+    </g>
+  </g>
+  <rect x="97" y="24" width="126" height="86" rx="10" fill="url(#screen)" stroke="#97f5ff" stroke-width="2"/>
+  <circle cx="160" cy="67" r="25" fill="#0c315b" fill-opacity=".63" stroke="#c3faff"/>
+  <path d="M154 54v26l20-13Z" fill="#eaffff"/>
+  <text x="20" y="158" fill="#edfcff" font-family="Arial,sans-serif" font-size="26" font-weight="700">Tekctura</text>
+  <path d="M279 158l18-18m-15 0h15v15" stroke="#6be4df" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

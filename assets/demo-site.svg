@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <style>
+    @keyframes hover { to { transform: translateY(-7px) } }
+    @keyframes orbit { to { stroke-dashoffset: -340 } }
+    @media (prefers-reduced-motion: no-preference) {
+      #cube { animation: hover 3s ease-in-out infinite alternate }
+      #trail { animation: orbit 9s linear infinite }
+    }
+  </style>
+  <defs>
+    <radialGradient id="sky" cy=".4" r=".7">
+      <stop stop-color="#503489"/><stop offset="1" stop-color="#101329"/>
+    </radialGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#bffbff"/><stop offset=".48" stop-color="#897dff"/><stop offset="1" stop-color="#442993"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="318" height="178" rx="19" fill="url(#sky)" stroke="#51437e"/>
+  <g fill="none" stroke="#b6a2ff" opacity=".42">
+    <ellipse cx="160" cy="72" rx="113" ry="28" transform="rotate(-16 160 72)"/>
+    <ellipse cx="160" cy="72" rx="90" ry="25" transform="rotate(21 160 72)"/>
+  </g>
+  <g id="cube" stroke="#dfdbff" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M160 24l43 24v50l-43 24-43-24V48Z" fill="url(#glass)"/>
+    <path d="M117 48l43 24 43-24-43-24Z" fill="#c6c1ff" fill-opacity=".54"/>
+    <path d="M160 72v50l43-24V48Z" fill="#6336cf" fill-opacity=".64"/>
+    <path d="M139 60l42-24m-42 24v50m42-50v50m-64-37 43 24 43-24m-64-37 42 24" fill="none" opacity=".5"/>
+  </g>
+  <ellipse id="trail" cx="160" cy="72" rx="113" ry="28" transform="rotate(-16 160 72)" fill="none" pathLength="340" stroke-dasharray="6 334" stroke-linecap="round" stroke="#a5ffff" stroke-width="4"/>
+  <path fill="#eeeaff" d="m75 34 2 7 7 2-7 2-2 7-2-7-7-2 7-2Zm164 58 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+  <text x="20" y="158" fill="#f3efff" font-family="Arial,sans-serif" font-size="26" font-weight="700">enkeym.site</text>
+  <path d="M279 158l18-18m-15 0h15v15" stroke="#cab9ff" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>
